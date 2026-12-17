@@ -1,0 +1,49 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050510;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  text-align: center;
+}
+
+h1 {
+  color: #00ffff;
+  text-shadow: 0 0 15px #00ffff;
+  padding: 12px;
+  font-size: 28px;
+}
+
+.players {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px;
+}
+
+.player-label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.p1 {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+.p2 {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+#game-container {
+  width: 100vw;
+  height: calc(100vh - 90px);
+  border-top: 2px solid #00ffff;
+  box-shadow: 0 0 15px #00ffff;
+}
